@@ -33,11 +33,14 @@ for i in range(1000000):
 
 # 配置主题
 jt -t monokai -f fira -fs 13 -cellw 90% -ofs 11 -dfs 11 -T -N
-　　-f(字体)  -fs(字体大小) -cellw(占屏比或宽度)  -ofs(输出段的字号)  -T(显示工具栏)  -N(显示自己主机名)
+
+-f(字体)  -fs(字体大小) -cellw(占屏比或宽度)  -ofs(输出段的字号)  -T(显示工具栏)  -N(显示自己主机名)
 
 # 代码自动补全
 !pip install jupyter_contrib_nbextensions
+
 !jupyter contrib nbextension install --user
 
 !pip install jupyter_nbextensions_configurator
+
 !jupyter nbextensions_configurator enable --user
